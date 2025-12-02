@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import com.jfoenix.controls.JFXDatePicker?>
+<?import com.jfoenix.controls.JFXTextArea?>
+<?import com.jfoenix.controls.JFXTextField?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.RowConstraints?>
+
+<GridPane gridLinesVisible="true" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="909.0" prefWidth="1219.0" stylesheets="@primer-light.css" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ProductivityController">
+  <columnConstraints>
+    <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+  </columnConstraints>
+  <rowConstraints>
+    <RowConstraints maxHeight="427.0" minHeight="10.0" prefHeight="105.0" vgrow="SOMETIMES" />
+    <RowConstraints maxHeight="804.0" minHeight="10.0" prefHeight="759.0" vgrow="SOMETIMES" />
+      <RowConstraints maxHeight="804.0" minHeight="10.0" prefHeight="77.0" vgrow="SOMETIMES" />
+  </rowConstraints>
+   <children>
+      <HBox alignment="CENTER" prefHeight="130.0" prefWidth="1219.0" spacing="10.0">
+         <children>
+            <JFXTextField fx:id="mno" alignment="CENTER" labelFloat="true" prefHeight="36.0" prefWidth="100.0" promptText="Machine No" style="-fx-font-weight: bold;" text="1" />
+            <JFXDatePicker fx:id="datefrom" prefHeight="36.0" prefWidth="159.0" promptText="Date From ..." style="-fx-font-weight: bold;" />
+            <JFXDatePicker fx:id="dateto" layoutX="440.0" layoutY="45.0" prefHeight="36.0" prefWidth="154.0" promptText="Date To ..." style="-fx-font-weight: bold;" />
+            <JFXTextField fx:id="timefrom" alignment="CENTER" labelFloat="true" prefHeight="36.0" prefWidth="171.0" promptText="Time From, Ex: 08:12:03" style="-fx-font-weight: bold;" text="08:00:00" />
+            <JFXTextField fx:id="timeto" alignment="CENTER" labelFloat="true" layoutX="681.0" layoutY="45.0" prefHeight="36.0" prefWidth="157.0" promptText="Time To, Ex: 10:15:13" style="-fx-font-weight: bold;" text="08:00:00" />
+            <ComboBox fx:id="order" prefWidth="150.0" promptText="Order By" style="-fx-font-weight: bold;" />
+            <JFXButton fx:id="getreport" buttonType="RAISED" onAction="#getreportaction" prefHeight="36.0" prefWidth="101.0" style="-fx-font-weight: bold; -fx-background-color: #d35400; -fx-background-radius: 3em; -fx-text-fill: black;" text="Get Report" />
+            <JFXButton fx:id="exporttoexcel" buttonType="RAISED" layoutX="1034.0" layoutY="45.0" onAction="#exporttoexcelaction" prefHeight="36.0" prefWidth="133.0" style="-fx-font-weight: bold; -fx-background-color: #1e8449; -fx-background-radius: 3em; -fx-text-fill: black;" text="Export To Excel" />
+         </children>
+      </HBox>
+      <TableView fx:id="table" prefHeight="200.0" prefWidth="200.0" style="-fx-font-weight: bold;" GridPane.rowIndex="1" />
+      <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="20.0" GridPane.rowIndex="2">
+         <children>
+            <Label style="-fx-font-weight: bold; -fx-text-fill: GREEN;" text="Click in textfield to get sum of filtered garments" />
+            <Pane prefHeight="67.0" prefWidth="298.0">
+               <children>
+                  <JFXButton fx:id="deleteall" buttonType="RAISED" layoutX="54.0" layoutY="16.0" onAction="#deleteallaction" prefHeight="36.0" prefWidth="193.0" style="-fx-background-color: tomato; -fx-font-weight: bold; -fx-text-fill: white; -fx-background-radius: 3em;" text="Delete All From Database" visible="false" />
+                  <JFXTextField fx:id="clickme" alignment="CENTER" labelFloat="true" layoutX="54.0" layoutY="7.0" onMouseClicked="#clickmeaction" promptText="Click Me ..." style="-fx-font-weight: bold; -fx-background-radius: 3em;" />
+               </children>
+            </Pane>
+            <JFXButton fx:id="chart" buttonType="RAISED" onAction="#chartaction" prefHeight="36.0" prefWidth="148.0" style="-fx-font-weight: bold; -fx-background-radius: 3em; -fx-background-color: #873e23;" text="View Chart" visible="false" />
+            <JFXTextArea fx:id="areaa" prefHeight="49.0" prefWidth="16.0" visible="false" />
+            <JFXButton fx:id="cleartable" buttonType="RAISED" onAction="#cleartableaction" prefHeight="36.0" prefWidth="140.0" style="-fx-background-color: #a569bd; -fx-font-weight: bold; -fx-text-fill: white; -fx-background-radius: 3em;" text="Clear Table" />
+         </children>
+         <padding>
+            <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+         </padding>
+      </HBox>
+   </children>
+</GridPane>

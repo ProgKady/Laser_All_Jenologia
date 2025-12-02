@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane id="AnchorPane" prefHeight="564.0" prefWidth="871.0" styleClass="viewerback" stylesheets="@primer-light.css" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="MainGUIController">
+   <children>
+      <ImageView fitHeight="707.0" fitWidth="862.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@abstract.jpg" />
+         </image>
+      </ImageView>
+      <Label layoutX="43.0" layoutY="36.0" onMouseClicked="#serveraction" style="-fx-font-weight: bold; -fx-font-size: 18; -fx-text-fill: black;" styleClass="server" stylesheets="@CSS.css">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor></Label>
+      <Label layoutX="35.0" layoutY="417.0" onMouseClicked="#reportaction" style="-fx-font-weight: bold; -fx-font-size: 18; -fx-text-fill: black;" styleClass="report" stylesheets="@CSS.css">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor></Label>
+      <Label contentDisplay="RIGHT" layoutX="602.0" layoutY="463.0" prefHeight="83.0" prefWidth="246.0" style="-fx-font-weight: bold; -fx-font-size: 13; -fx-text-fill: white;" styleClass="kadysoftltd" stylesheets="@CSS.css" text="All Rights Reserved For" />
+      <Label contentDisplay="RIGHT" layoutX="604.0" layoutY="36.0" prefHeight="44.0" prefWidth="242.0" style="-fx-font-weight: bold; -fx-font-size: 14; -fx-text-fill: white;" styleClass="tandcgarments" stylesheets="@CSS.css" text="This Software Created For" />
+      <Label graphicTextGap="22.0" layoutX="381.0" layoutY="241.0" onMouseClicked="#datashowaction" style="-fx-font-weight: bold; -fx-font-size: 18; -fx-text-fill: black;" styleClass="shower" stylesheets="@CSS.css">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor></Label>
+   </children>
+</AnchorPane>

@@ -1,0 +1,40 @@
+<!DOCTYPE HTML>
+<html>
+<head>  
+  <script type="text/javascript">
+  window.onload = function () {
+
+    var chart = new CanvasJS.Chart("chartContainer",
+    {
+        axisY:{
+            valueFormatString:"$#######.00"
+        },
+        axisX:{
+           valueFormatString:"####"
+        },
+      data: [
+      {        
+        type: "spline",
+        xValueFormatString:"####",
+        yValueFormatString:"$#######.00",
+        dataPoints: [
+        { x: "1910", y: 100000 },
+        { x: "1920", y: 51000},
+        { x: "1930", y: 160000 },
+        
+        
+        ]
+      }
+      ]
+    });
+
+    chart.render();
+  }
+  </script>
+  <script type="text/javascript" src="https://cdn.canvasjs.com/canvasjs.min.js"></script>
+</head>
+<body>
+  <div id="chartContainer" style="height: 300px; width: 100%;">
+  </div>
+</body>
+</html>

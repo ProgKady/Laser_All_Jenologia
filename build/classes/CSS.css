@@ -1,0 +1,112 @@
+
+
+
+.viewerback
+{
+
+-fx-background-image : url("BG.jpg");
+
+}
+
+
+.server
+{
+
+-fx-graphic : url("server.png");
+
+}
+
+.shower
+{
+
+-fx-graphic : url("shower.png");
+
+}
+
+.report
+{
+
+-fx-graphic : url("report.png");
+
+}
+
+
+
+.kadysoftltd
+{
+
+-fx-graphic : url("Kadysoft.png");
+
+}
+
+
+
+.tandcgarments
+{
+
+-fx-graphic : url("tandc_logo.png");
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.machine
+{
+
+-fx-graphic : url("machine.png");
+
+}
+
+.idddd
+{
+
+-fx-graphic : url("id.png");
+
+}
+
+.init
+{
+
+-fx-graphic : url("init.png");
+
+}
+
+.enddd
+{
+
+-fx-graphic : url("end.png");
+
+}
+
+.model
+{
+
+-fx-graphic : url("model.png");
+
+}
+
+.unit
+{
+
+-fx-graphic : url("unit.png");
+
+}
+
+.perform
+{
+
+-fx-graphic : url("performance.png");
+
+}
